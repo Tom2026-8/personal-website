@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta
+      name="description"
+      content="陈明湖的机械工程个人作品集，涵盖机械系统设计、三维建模与工程仿真。"
+    >
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+    <title>陈明湖｜机械工程作品集</title>
+  </head>
+  <body>
+    <header class="site-header" data-site-header>
+      <a class="brand" href="#about" aria-label="返回陈明湖个人主页顶部">
+        <span class="brand-mark" aria-hidden="true">CMH</span>
+        <span class="brand-name">陈明湖</span>
+      </a>
+
+      <nav class="main-navigation" aria-label="主导航">
+        <a href="#about">基础信息</a>
+        <a href="#projects">项目展示</a>
+        <a href="#skills">技能包</a>
+        <a href="#honors">所获荣誉</a>
+        <a href="#contact">联系我</a>
+      </nav>
+
+      <a class="header-cta" href="#contact">洽谈合作</a>
+    </header>
+
+    <main>
+      <section class="hero section-shell" id="about" aria-labelledby="hero-title">
+        <div class="hero-copy" data-reveal>
+          <p class="eyebrow">MECHANICAL ENGINEERING · PORTFOLIO</p>
+          <h1 id="hero-title">用工程方法，<br>让构想精准落地。</h1>
+          <p class="hero-intro">
+            陈明湖，杭州电子科技大学机械设计制造及其自动化专业本科生，专注于机械系统设计、三维建模与工程仿真。
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">浏览项目</a>
+            <a class="text-link" href="#contact">联系我 <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+
+        <aside class="hero-profile" aria-label="个人基础信息" data-reveal>
+          <p class="profile-index">01 / PROFILE</p>
+          <dl class="profile-facts">
+            <div>
+              <dt>求职意向</dt>
+              <dd>机械工程师</dd>
+            </div>
+            <div>
+              <dt>现居</dt>
+              <dd>浙江 · 杭州</dd>
+            </div>
+            <div>
+              <dt>教育背景</dt>
+              <dd>杭州电子科技大学</dd>
+            </div>
+            <div>
+              <dt>专业排名</dt>
+              <dd>前 10%</dd>
+            </div>
+          </dl>
+        </aside>
+      </section>
+
+      <section class="education-band" aria-labelledby="education-title" data-reveal>
+        <p class="section-index">02 / EDUCATION</p>
+        <div class="education-detail">
+          <h2 id="education-title">杭州电子科技大学</h2>
+          <p>机械设计制造及其自动化 · 本科</p>
+        </div>
+        <p class="education-period">2025.09 — 2029.06</p>
+      </section>
+
+      <section class="projects section-shell" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading" data-reveal>
+          <p class="section-index">03 / SELECTED WORK</p>
+          <h2 id="projects-title">项目展示</h2>
+          <p>从复杂机构设计到仿真验证，以可落地的工程成果回应真实场景。</p>
+        </div>
+
+        <div class="project-grid" aria-label="项目列表">
+          <article
+            class="project-card project-card-featured"
+            data-modal-target="scallion"
+            tabindex="0"
+            role="button"
+            aria-haspopup="dialog"
+            aria-controls="modal-scallion"
+            data-reveal
+          >
+            <figure
+              class="media-placeholder media-placeholder-large has-image"
+              data-image-placeholder
+            >
+              <img class="project-image" src="assets/scallion-system.jpg" alt="全自动大葱后处理机械系统设计与实现项目图片">
+              <figcaption>PROJECT IMAGE / 01</figcaption>
+            </figure>
+            <div class="project-card-content">
+              <p class="project-meta">2025.10 — 2026.05 · 项目负责人</p>
+              <h3>全自动大葱后处理机械系统设计与实现</h3>
+              <p class="project-summary">以切须、清洗、脱水、包装四大工序，构建面向量产的一体化自动产线。</p>
+              <ul class="project-highlights" aria-label="项目成果摘要">
+                <li>超 1500 个零部件参数化建模</li>
+                <li>单线用工由 6–8 人降至 1–2 人</li>
+                <li>国家级一等奖</li>
+              </ul>
+              <span class="card-detail-link">查看完整项目 <span aria-hidden="true">+</span></span>
+            </div>
+          </article>
+
+          <article
+            class="project-card project-card-compact"
+            data-modal-target="auv"
+            tabindex="0"
+            role="button"
+            aria-haspopup="dialog"
+            aria-controls="modal-auv"
+            data-reveal
+          >
+            <figure
+              class="media-placeholder media-placeholder-data has-image"
+              data-image-placeholder
+            >
+              <img class="project-image" src="assets/auv-static-analysis.png" alt="面向 AUV 重心调节系统的结构静力学仿真与设计验证项目图片">
+              <figcaption>PROJECT IMAGE / 02</figcaption>
+            </figure>
+            <div class="project-card-content">
+              <p class="project-meta">2026.04 — 2026.05 · 项目负责人</p>
+              <p class="project-number">0.35 <span>→</span> 0.15 <small>mm</small></p>
+              <h3>面向 AUV 重心调节系统的结构静力学仿真与设计验证</h3>
+              <p class="project-summary">通过局部网格细化与尺寸寻优，将丝杠最大挠度收敛至安全工作阈值。</p>
+              <span class="card-detail-link">查看仿真验证 <span aria-hidden="true">+</span></span>
+            </div>
+          </article>
+
+          <article
+            class="project-card project-card-image-led"
+            data-modal-target="drone"
+            tabindex="0"
+            role="button"
+            aria-haspopup="dialog"
+            aria-controls="modal-drone"
+            data-reveal
+          >
+            <figure
+              class="media-placeholder media-placeholder-wide has-image"
+              data-image-placeholder
+            >
+              <img class="project-image" src="assets/drone-model.jpg" alt="四旋翼无人机整机三维建模与飞行动力学仿真项目图片">
+              <figcaption>PROJECT IMAGE / 03</figcaption>
+            </figure>
+            <div class="project-card-content">
+              <p class="project-meta">2025.11 — 2025.12 · 团队负责人</p>
+              <h3>四旋翼无人机整机三维建模与飞行动力学仿真</h3>
+              <p class="project-summary">完成从二维图纸到三维数字样机的逆向建模与运动仿真验证闭环。</p>
+              <span class="card-detail-link">查看建模过程 <span aria-hidden="true">+</span></span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="skills section-shell" id="skills" aria-labelledby="skills-title">
+        <div class="skills-intro" data-reveal>
+          <p class="section-index">04 / TOOLKIT</p>
+          <h2 id="skills-title">技能包</h2>
+          <p>覆盖从二维工程图、参数化建模到结构仿真与 AI 辅助工程流程的完整工作链路。</p>
+        </div>
+
+        <div class="skill-list">
+          <article class="skill-row" data-reveal>
+            <p class="skill-order">01</p>
+            <div>
+              <h3>AutoCAD</h3>
+              <p>依据 GB/T 国家制图标准完成零件图、装配图、尺寸标注与公差配合定义。</p>
+            </div>
+            <p class="skill-tag">工程制图</p>
+          </article>
+          <article class="skill-row" data-reveal>
+            <p class="skill-order">02</p>
+            <div>
+              <h3>ANSYS</h3>
+              <p>完成静力学、模态与流体分析的边界条件定义、网格策略和求解结果判定。</p>
+            </div>
+            <p class="skill-tag">有限元仿真</p>
+          </article>
+          <article class="skill-row" data-reveal>
+            <p class="skill-order">03</p>
+            <div>
+              <h3>SolidWorks</h3>
+              <p>开展多部件参数化建模、全约束装配、干涉检查与运动仿真迭代。</p>
+            </div>
+            <p class="skill-tag">三维设计</p>
+          </article>
+          <article class="skill-row" data-reveal>
+            <p class="skill-order">04</p>
+            <div>
+              <h3>Claude / GPT AI</h3>
+              <p>将大模型用于工程报错排查、原理论证、非结构化资料提取与技术文档整理。</p>
+            </div>
+            <p class="skill-tag">工程协作</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="honors section-shell" id="honors" aria-labelledby="honors-title">
+        <div class="honors-heading" data-reveal>
+          <p class="section-index">05 / RECOGNITION</p>
+          <h2 id="honors-title">所获荣誉</h2>
+        </div>
+        <div class="honor-wall" data-reveal>
+          <p class="honor-featured">第十二届机械创新设计大赛<br><strong>慧鱼组 · 国家级一等奖</strong></p>
+          <ul class="honor-list">
+            <li>全自动大葱后处理机械系统 · 国家级一等奖</li>
+            <li>第七届英洛华杯建模竞赛 · 校一等奖</li>
+            <li>第三届舜宇杯仿真竞赛 · 校一等奖</li>
+            <li>第十六届慧创 · 一等奖</li>
+            <li>焊接大赛 · 一等奖</li>
+            <li>校三等奖学金 · 创新创业奖学金 · CET-4</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="contact section-shell" id="contact" aria-labelledby="contact-title">
+        <div class="contact-copy" data-reveal>
+          <p class="section-index">06 / CONTACT</p>
+          <h2 id="contact-title">让下一个工程构想，<br>从一次对话开始。</h2>
+          <p>欢迎联系，共同讨论机械设计、产品开发与工程仿真方向的合作机会。</p>
+          <dl class="contact-list">
+            <div>
+              <dt>邮箱</dt>
+              <dd><a href="mailto:19245854503@163.com">19245854503@163.com</a></dd>
+            </div>
+            <div>
+              <dt>电话 / 微信</dt>
+              <dd><a href="tel:19245854503">192-4585-4503</a></dd>
+            </div>
+            <div>
+              <dt>地点</dt>
+              <dd>浙江 · 杭州</dd>
+            </div>
+          </dl>
+        </div>
+
+        <aside class="qr-card" aria-label="微信二维码放置区" data-reveal>
+          <img class="qr-image" data-qr-placeholder src="assets/wechat-qr.jpg" alt="陈明湖的微信二维码">
+          <p>扫码添加微信</p>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2026 陈明湖 · Mechanical Engineering Portfolio</p>
+      <a href="#about">返回顶部 ↑</a>
+    </footer>
+
+    <div class="modal-layer" id="modal-scallion" data-modal="scallion" role="dialog" aria-modal="true" aria-labelledby="modal-scallion-title" aria-hidden="true" hidden>
+      <div class="modal-panel" role="document">
+        <button class="modal-close" type="button" data-modal-close aria-label="关闭项目详情">×</button>
+        <p class="modal-kicker">PROJECT 01 · 2025.10 — 2026.05</p>
+        <h2 id="modal-scallion-title">全自动大葱后处理机械系统设计与实现</h2>
+        <div class="modal-detail-grid">
+          <article>
+            <h3>项目背景</h3>
+            <p>面向大葱种植后处理高度依赖人工的痛点，设计一台集切须、清洗、脱水、包装于一体的自动化机械系统。</p>
+          </article>
+          <article>
+            <h3>核心职责</h3>
+            <p>负责执行、传动、支撑三大单元的模块化拆分，以及整机结构设计、装配校验与样机联调。</p>
+          </article>
+          <article>
+            <h3>工程方法</h3>
+            <p>使用 SolidWorks 完成超 1500 个零部件参数化建模；经 30 余轮运动仿真迭代，实现零干涉与运动轨迹精准收敛，并输出 20 余张符合 GB/T 的工程图纸。</p>
+          </article>
+          <article>
+            <h3>结果与交付</h3>
+            <p>产线效率较纯人工提升超 100%，单线用工由 6–8 人减少至 1–2 人；样机已赴青岛现场联调交付，项目获国家级一等奖。</p>
+          </article>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal-layer" id="modal-auv" data-modal="auv" role="dialog" aria-modal="true" aria-labelledby="modal-auv-title" aria-hidden="true" hidden>
+      <div class="modal-panel" role="document">
+        <button class="modal-close" type="button" data-modal-close aria-label="关闭项目详情">×</button>
+        <p class="modal-kicker">PROJECT 02 · 2026.04 — 2026.05</p>
+        <h2 id="modal-auv-title">面向 AUV 重心调节系统的结构静力学仿真与设计验证</h2>
+        <div class="modal-detail-grid">
+          <article>
+            <h3>项目背景</h3>
+            <p>针对 AUV 重心调节机构在运行中的变形与干涉风险，开展结构静力学分析与参数化优化验证。</p>
+          </article>
+          <article>
+            <h3>建模策略</h3>
+            <p>基于 ANSYS Workbench 对机体拓扑进行简化，定义丝杠/滑块 Frictionless 与紧固件 No Separation 接触对。</p>
+          </article>
+          <article>
+            <h3>仿真验证</h3>
+            <p>对丝杠核心区实施 2 mm 局部网格细化，在真实载荷下进行尺寸寻优，评估最大挠度响应与结构安全裕度。</p>
+          </article>
+          <article>
+            <h3>优化成果</h3>
+            <p>将丝杠最大挠度由 0.35 mm 收敛至 0.15 mm 安全工作阈值内，输出可直接指导加工的有限元报告，项目获校级一等奖。</p>
+          </article>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal-layer" id="modal-drone" data-modal="drone" role="dialog" aria-modal="true" aria-labelledby="modal-drone-title" aria-hidden="true" hidden>
+      <div class="modal-panel" role="document">
+        <button class="modal-close" type="button" data-modal-close aria-label="关闭项目详情">×</button>
+        <p class="modal-kicker">PROJECT 03 · 2025.11 — 2025.12</p>
+        <h2 id="modal-drone-title">四旋翼无人机整机三维建模与飞行动力学仿真</h2>
+        <div class="modal-detail-grid">
+          <article>
+            <h3>项目背景</h3>
+            <p>针对四旋翼无人机从二维图纸向三维数字样机升级的需求，主导完成整机逆向建模与飞行动力学仿真验证。</p>
+          </article>
+          <article>
+            <h3>建模范围</h3>
+            <p>重构机架承力结构、复杂旋翼桨叶与飞控仓等核心特征，完成数十个关键部件的参数化建模与多层级全约束装配。</p>
+          </article>
+          <article>
+            <h3>设计验证</h3>
+            <p>引入 DFM 思维优化节点配合公差，并通过多轮运动仿真调优旋翼参数和整机重心分布。</p>
+          </article>
+          <article>
+            <h3>优化成果</h3>
+            <p>攻克二维数据升维与曲面特征重构难点，实现整机零干涉装配，优化后的重心满足飞行姿态稳定性要求，项目获校级一等奖。</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
